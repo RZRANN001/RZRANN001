@@ -1,4 +1,5 @@
 ## Hi there 👋
+📫 How to reach me: rzrann001@myuct.ac.za , annekiesha@gmail.com
 
 <!--
 **RZRANN001/RZRANN001** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
